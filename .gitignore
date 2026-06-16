@@ -1,0 +1,11 @@
+*
+!.gitignore
+!*.md
+!test
+!test/**
+!.github/
+!.github/**
+!asset/
+!asset/**
+!*.txt
+__pycache__
